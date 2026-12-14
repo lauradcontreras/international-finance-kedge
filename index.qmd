@@ -142,6 +142,12 @@ smaller half of the paper.
 :::
 
 ::: {.session}
+[Where the class stands]{.title}
+[[Presentations and the individual assignment](exam/marks-summary.pdf)]{.links}
+[Group marks and the spread across the cohort. **Your own marks are on [LEARN](http://learn.kedgebs.com).**]{.soon}
+:::
+
+::: {.session}
 [Revision guide]{.title}
 [[The whole course, session by session](exam/revision-guide.pdf)]{.links}
 [What each session covered, how to approach every Problem — steps, not solutions — and all the formulas, tagged by chapter.]{.soon}
