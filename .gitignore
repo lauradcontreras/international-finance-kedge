@@ -33,3 +33,6 @@ render-log.txt
 _quarto_internal_scss_error.scss
 **/_quarto_internal_scss_error.scss
 _to_delete/
+
+# student grades — never publish
+grades/
